@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tree Lainna | Web Platform</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="site-nav">
+        <div class="nav-inner">
+            <a href="#home" class="brand">Tree <span>Lainna</span></a>
+            <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">&#9776;</button>
+            <nav>
+                <ul class="links" id="navLinks">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#why-tree">Why This Tree</a></li>
+                    <li><a href="#science">The Science</a></li>
+                    <li><a href="#location">Location</a></li>
+                    <li><a href="#monitoring">Monitoring Log</a></li>
+                    <li><a href="#matters">Why It Matters</a></li>
+                    <li><a href="#feature">Nature Corner</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ================= SECTION 1: HOME ================= -->
+    <section id="home" class="hero">
+        <div class="wrap">
+            <div>
+                <span class="eyebrow-tag"> Monitoring  Web Platform</span>
+                <h1> A Malunggay and Calamansi </h1>
+                <p class="lead">This is the living record of Tree Lainna: a Malunggay, or horseradish tree (<em>Moringa oleifera</em>), seedling
+                    planted in
+                    Zone 2, Urdaneta, Victoria, Oriental Mindoro and a Calamansi, also called calamondin or Philippine lime (<em>Citrus microcarpa</em>), seedling planted in
+                    Sitio 3, Malabo, that we planted, measured, and cared
+                    for over one semester — and the reasons we think two different, everyday Filipino trees both belong
+                    in
+                    backyards across Oriental Mindoro.</p>
+                <div class="quickfacts">
+                    <div><span class="num">2</span><span class="lbl">Species: Malunggay &amp; Calamansi</span></div>
+                    <div><span class="num">16</span><span class="lbl">weeks of monitoring</span></div>
+                    <div><span class="num" id="daysCounter">0</span><span class="lbl">days since planting</span></div>
+                </div>
+                <div class="tree-anim-wrap">
+                    <div class="tree-anim-item">
+                        <canvas id="treeAnimMalunggay" width="150" height="200"></canvas>
+                        <span class="tree-anim-caption">Malunggay </span>
+                    </div>
+                    <div class="tree-anim-item">
+                        <canvas id="treeAnimCalamansi" width="150" height="200"></canvas>
+                        <span class="tree-anim-caption">Calamansi </span>
+                    </div>
+                </div>
+            </div>
+            <div class="photo-upload hero-photo" id="uploadHero">
+                <img id="imgHero" alt="Hero photo of Tree Lainna">
+                <div class="upload-hint"><span class="icon">&#128247;</span><span>Add file:<br>images/hero.jpg</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= SECTION 2: WHY I CHOSE THIS TREE ================= -->
+    <section id="why-tree" class="block reveal">
+        <div class="wrap">
+            <div class="sec-head">
+                <span class="sec-num">Section 02</span>
+                <h2>Why We Chose These Trees</h2>
+                
+            </div>
+
+            <div class="narrative-grid">
+                <div class="narrative-card">
+                    <h3>Lor, Arianna Marie D.</h3>
+                    <div class="photo-upload" id="uploadP1">
+                        <img id="imgP1" alt="Arianna Marie Lor at the Malunggay planting site">
+                        <div class="upload-hint"><span class="icon">&#128247;</span><span>Add file:<br>images/lor-narrative.jpg</span></div>
+                    </div>
+                    <p>I chose malunggay because I don't have to explain it.</p>
+                    <p>It's not some rare flower from a mountain top that only blooms once a year. It's the messy tree
+                        behind
+                        the kitchen. The one Lola points at and says, "kuha ka nga, isahog mo sa tinola." We all grew up
+                        with it,
+                        so when I put it in a story, the reader already knows it. I don't need to make it exotic. I can
+                        just say —
+                        the most powerful thing in this yard is the one we stopped noticing.</p>
+                    <p>I love that it refuses to die. You can cut it down to a stump, leave it in bad soil, forget to
+                        water it
+                        in the drought, and it still comes back. Thinner, but alive. Bushier, even. When I need to write
+                        about
+                        someone who has been through a lot and keeps going anyway, I don't want a perfect lotus in a
+                        clean pond. I
+                        want malunggay. It survives precisely because no one is pampering it.</p>
+                    <p>And nobody learned about it from a textbook. You learned it from your mama. From the tita who
+                        makes sure
+                        there's always malunggay in the monggo. That matters to me. When a character uses it, she's not
+                        discovering a cure, she's remembering. She's doing what her mother did. It's love as daily labor
+                        — a
+                        handful of leaves in the soup, not a magic potion.</p>
+                    <p>That's why it heals without magic. It doesn't fix everything in one night. It just makes the body
+                        a
+                        little stronger, day by day. It feels true.</p>
+                    <p>For me, that's the quietest kind of defiance. The world now sells it in fancy capsules as
+                        "superfood,"
+                        but for us, it's just malunggay. Free, on the branch, enough for the neighbors. While the world
+                        tries to
+                        put a price on it, it just keeps growing in the backyard, feeding anyone who knows to pick it.
+                    </p>
+                </div>
+
+                <div class="narrative-card">
+                    <h3>Nicol, Laidee Kharyl G.</h3>
+                    <div class="photo-upload" id="uploadP2">
+                        <img id="imgP2" alt="Laidee Kharyl G. Nicol at the Calamansi planting site">
+                        <div class="upload-hint"><span class="icon">&#128247;</span><span>Add file:<br>images/nicol-narrative.jpg</span></div>
+                    </div>
+                    <p>I chose to plant a calamansi tree because it is perfectly adapted to our warm, tropical climate
+                        and
+                        thrives with very little effort on my part. I love that this resilient citrus variety is an
+                        everbearing
+                        plant, meaning it will continuously flower and give me fruit all year round instead of just once
+                        a
+                        season. Since it stays relatively small and compact, it is incredibly space-friendly and fits
+                        perfectly
+                        into my garden without crowding other plants. By choosing a grafted seedling, I can fast-track
+                        the process
+                        and look forward to my very first bountiful harvest in just one to two years. Once it is
+                        established, the
+                        tree is remarkably hardy, resisting minor droughts and needing only regular watering and plenty
+                        of direct
+                        sunlight to flourish.</p>
+                    <p>Having a homegrown calamansi tree gives me convenient, instant access to a daily cooking staple
+                        right
+                        outside my door for my dipping sauces, marinades, and favorite meals. I also value it for its
+                        health
+                        benefits, as the fruit is packed with Vitamin C and antioxidants to help boost my family's
+                        immunity and
+                        provide a natural remedy for coughs and colds. Beyond the practical harvest, the tree
+                        beautifully enhances
+                        my home with its glossy green leaves and fragrant white blossoms that make the air smell
+                        amazing.
+                        Cultivating this plant is a highly economical choice for me, helping me save money on groceries
+                        while
+                        ensuring that the fruit we consume is fully organic and pesticide-free. Ultimately, planting
+                        this
+                        calamansi tree allows me to blend backyard aesthetics with self-sufficiency, giving me a
+                        sustainable,
+                        lifetime supply of fresh citrus for my household.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= SECTION 3: SCIENCE BEHIND THE TREE ================= -->
+    <section id="science" class="block reveal">
+        <div class="wrap sci-grid">
+            <div>
+                <div class="sec-head">
+                    <span class="sec-num">Section 03</span>
+                    <h2>The Science Behind Our Two Trees</h2>
+                </div>
+
+                <h3 style="font-size:1.1rem;color:var(--leaf);">Malunggay, or horseradish tree (<em>Moringa oleifera</em>)</h3>
+                <p><strong>Classification.</strong> <em>Moringa oleifera</em>, commonly called malunggay in the Philippines and the horseradish tree in English,
+                    belongs to
+                    the family Moringaceae. It is the most widely cultivated of the thirteen known <em>Moringa</em> species and
+                    is native
+                    to the sub-Himalayan regions of India, though it has naturalized across the Philippines and much of
+                    the
+                    tropics.</p>
+                <p><strong>Growth habit.</strong> The malunggay (horseradish tree) is a fast-growing, deciduous tree that can reach 5–10 meters
+                    in
+                    height. Seedlings can grow more than 2 meters in their first year under good conditions, which is
+                    why it is
+                    commonly used in reforestation and agroforestry programs.</p>
+                <p><strong>Site requirements.</strong> The species tolerates a wide range of soils, including poor and
+                    sandy
+                    soils, but grows best in well-drained loam with a pH between 6.3 and 7.0. It needs full sun and is
+                    drought
+                    tolerant once established.</p>
+                <p><strong>Ecological and nutritional value.</strong> Malunggay leaves are exceptionally high in protein,
+                    vitamin
+                    A, vitamin C, calcium, and iron relative to other leafy vegetables, which is why it is promoted by
+                    DOH and
+                    DSWD nutrition programs.</p>
+
+                <h3 style="font-size:1.1rem;color:var(--gold);margin-top:30px;">Calamansi, or calamondin / Philippine lime (<em>Citrus microcarpa</em>)</h3>
+                <p><strong>Classification.</strong> Calamansi, also written kalamansi and known in English as calamondin or Philippine lime (scientific name <em>Citrus
+                    microcarpa</em>,
+                    sometimes classified as <em>Citrofortunella microcarpa</em>), is a citrus hybrid believed to be a natural
+                    cross
+                    between a mandarin orange and a kumquat. It is deeply embedded in Filipino cuisine as a souring and
+                    flavoring agent.</p>
+                <p><strong>Growth habit.</strong> Calamansi is a small, compact, evergreen tree or shrub, typically
+                    reaching
+                    only 2–7 meters at maturity. It grows far more slowly than malunggay — height gains are modest in the
+                    first
+                    year, but the tree produces fragrant white flowers and small round fruit (2–4 cm) often within 2–3
+                    years.</p>
+                <p><strong>Site requirements.</strong> Calamansi prefers well-drained, slightly acidic soil (pH 5.5–6.5)
+                    and
+                    full sun to light partial shade. It is less drought-tolerant than malunggay as a seedling and benefits
+                    from
+                    regular, consistent watering, especially during dry months.</p>
+                <p><strong>Ecological and economic value.</strong> Calamansi fruit is rich in vitamin C and is a staple
+                    household and backyard-economy crop across the Philippines; its evergreen canopy also provides more
+                    constant
+                    shade and ground cover than malunggay's deciduous habit.</p>
+
+                <div class="refs">
+                    <strong>References (APA format)</strong>
+                    <ul>
+                        <li>Orwa, C., Mutua, A., Kindt, R., Jamnadass, R., &amp; Simons, A. (2009). <em>Moringa
+                                oleifera</em>. In
+                            <em>Agroforestree database: A tree reference and selection guide</em> (Version 4.0). World
+                            Agroforestry
+                            Centre (ICRAF). https://apps.worldagroforestry.org/treedb2/AFTPDFS/Moringa_oleifera.PDF
+                        </li>
+                        <li>Abdoun, K., Alsagan, A., Altahir, O., Suliman, G., Al-Haidary, A., &amp; Alsaiady, M.
+                            (2023).
+                            Cultivation and uses of <em>Moringa oleifera</em> as non-conventional feed stuff in
+                            livestock production:
+                            A review. <em>Life, 13</em>(1), Article 63. https://doi.org/10.3390/life13010063</li>
+                        <li>Agricultural Training Institute, Department of Agriculture Region IV-B (MIMAROPA). (2022).
+                            <em>Calamansi</em> [Fact sheet].
+                            https://ati2.da.gov.ph/ati-4b/content/sites/default/files/2022-12/calamansi_final.pdf
+                        </li>
+                        <li>Morton, J. F. (1987). Calamondin. In <em>Fruits of warm climates</em> (pp. 176–178). Julia
+                            F. Morton /
+                            Purdue University Center for New Crops and Plant Products.
+                            https://www.hort.purdue.edu/newcrop/morton/calamondin.html</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div>
+                <div class="fact-panel">
+                    <h4>Malunggay profile</h4>
+                    <dl>
+                        <dt>English name</dt>
+                        <dd>Horseradish tree</dd>
+                        <dt>Scientific name</dt>
+                        <dd><em>Moringa oleifera</em></dd>
+                        <dt>Family</dt>
+                        <dd>Moringaceae</dd>
+                        <dt>Mature height</dt>
+                        <dd>5–10 m</dd>
+                        <dt>Sunlight</dt>
+                        <dd>Full sun</dd>
+                        <dt>Soil</dt>
+                        <dd>Well-drained loam, tolerant of poor soils</dd>
+                        <dt>Growth rate</dt>
+                        <dd>Very fast (2+ m / year, seedling stage)</dd>
+                        <dt>Water need</dt>
+                        <dd>Moderate; drought-tolerant once mature</dd>
+                    </dl>
+                </div>
+
+                <div class="fact-panel" style="margin-top:20px;background:#5b4a23;">
+                    <h4 style="color:#f0dca8;">Calamansi profile</h4>
+                    <dl>
+                        <dt>English name</dt>
+                        <dd>Calamondin / Philippine lime</dd>
+                        <dt>Scientific name</dt>
+                        <dd><em>Citrus microcarpa</em></dd>
+                        <dt>Family</dt>
+                        <dd>Rutaceae</dd>
+                        <dt>Mature height</dt>
+                        <dd>2–7 m</dd>
+                        <dt>Sunlight</dt>
+                        <dd>Full sun to partial shade</dd>
+                        <dt>Soil</dt>
+                        <dd>Well-drained, slightly acidic loam</dd>
+                        <dt>Growth rate</dt>
+                        <dd>Slow to moderate; fruits in 2–3 years</dd>
+                        <dt>Water need</dt>
+                        <dd>Regular, consistent watering as a seedling</dd>
+                    </dl>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= SECTION 4: PLANTING LOCATION ================= -->
+    <section id="location" class="block reveal">
+        <div class="wrap">
+            <div class="sec-head">
+                <span class="sec-num">Section 04</span>
+                <h2>Planting Location</h2>
+                <p> Malunggay is planted in Zone 2, Urdaneta, Victoria, Oriental Mindoro and Calamansi is planted in Sitio 3, Malabo.</p>
+            </div>
+
+            <div class="location-grid">
+
+                <!-- TREE 1 — ZONE 2, URDANETA, VICTORIA, ORIENTAL MINDORO — MALUNGGAY -->
+                <div class="location-card">
+                    <h3> Malunggay (horseradish tree)</h3>
+                    <span class="place-tag">Zone 2, Urdaneta, Victoria, Oriental Mindoro</span>
+
+                    <div class="map-frame">
+                        <iframe id="mapMabini" loading="lazy"
+                            title="Zone 2, Urdaneta, Victoria, Oriental Mindoro planting site map"
+                            src="https://www.openstreetmap.org/export/embed.html?bbox=121.2774%2C13.1783%2C121.3174%2C13.2183&layer=mapnik&marker=13.1983%2C121.2974">
+                        </iframe>
+                    </div>
+
+                    <div class="coord-readout">GPS coordinates: <strong>13.1983&deg; N, 121.2974&deg; E</strong> ( Barangay Urdaneta, Victoria)</div>
+                    <p style="margin-top:16px;">This site is a backyard located in Zone 2, Urdaneta, just a short
+                        distance from
+                        our family home. It receives full sunlight throughout most of the day and has loamy soil, which
+                        is
+                        suitable for growing various plants and trees. We selected this location because Malunggay
+                        (<em>Moringa
+                        oleifera</em>) thrives in warm climates, requires ample sunlight, and grows well in well-drained soil
+                        conditions. The backyard is easily accessible, allowing our family to regularly monitor, water,
+                        and care
+                        for the plant. In addition, planting Malunggay in our backyard helps improve the environment by
+                        providing
+                        greenery, helping reduce soil erosion, and contributing to cleaner air. The land is owned and
+                        managed by
+                        the LOR family, ensuring proper maintenance and protection of the plant. The site is not part of
+                        an
+                        existing barangay tree-planting program, but it supports environmental conservation efforts
+                        through
+                        backyard gardening and tree planting.</p>
+
+                    <div class="photo-row">
+                        <div class="photo-upload" id="uploadMabini1">
+                            <img id="imgMabini1"
+                                alt="Zone 2, Urdaneta, Victoria, Oriental Mindoro planting site, view 1">
+                            <div class="upload-hint"><span class="icon">&#128247;</span><span>Add file:<br>images/urdaneta-1.jpg</span></div>
+                        </div>
+                        <div class="photo-upload" id="uploadMabini2">
+                            <img id="imgMabini2"
+                                alt="Zone 2, Urdaneta, Victoria, Oriental Mindoro planting site, view 2">
+                            <div class="upload-hint"><span class="icon">&#128247;</span><span>Add file:<br>images/urdaneta-2.jpg</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TREE 2 — MALABO — CALAMANSI -->
+                <div class="location-card">
+                    <h3>Tree Lainna 2 — Calamansi (calamondin)</h3>
+                    <span class="place-tag">Sitio 3, Malabo</span>
+
+                    <div class="map-frame">
+                        <iframe id="mapMalabo" loading="lazy" title="Sitio 3, Malabo planting site map"
+                            src="https://www.openstreetmap.org/export/embed.html?bbox=121.2846%2C13.1447%2C121.3246%2C13.1847&layer=mapnik&marker=13.1647%2C121.3046">
+                        </iframe>
+                    </div>
+
+                    <div class="coord-readout">GPS coordinates: <strong>13.1647&deg; N, 121.3046&deg; E</strong> ( Barangay Malabo, Victoria)</div>
+
+                    <p style="margin-top:16px;">This site is a backyard located in Sitio 3, Malabo, just a short
+                        distance from
+                        our residence. It receives full sunlight and is situated on loamy, well-drained soil, which is
+                        favorable
+                        for plant growth. The site was selected because Calamansi (<em>Citrus microcarpa</em>) thrives in areas
+                        with
+                        adequate sunlight, proper drainage, and sufficient space for healthy root and canopy
+                        development.
+                        Furthermore, the location allows for regular monitoring and maintenance, ensuring the plant's
+                        healthy
+                        growth and productivity. The land is privately owned and managed by the NICOL family and is not
+                        part of
+                        an existing barangay tree-planting program.</p>
+
+                    <div class="photo-row">
+                        <div class="photo-upload" id="uploadMalabo1">
+                            <img id="imgMalabo1" alt="Sitio 3, Malabo planting site, view 1">
+                            <div class="upload-hint"><span class="icon">&#128247;</span><span>Add file:<br>images/malabo-1.jpg</span></div>
+                        </div>
+                        <div class="photo-upload" id="uploadMalabo2">
+                            <img id="imgMalabo2" alt="Sitio 3, Malabo planting site, view 2">
+                            <div class="upload-hint"><span class="icon">&#128247;</span><span>Add file:<br>images/malabo-2.jpg</span></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= SECTION 5: MONITORING LOG ================= -->
+    <section id="monitoring" class="block reveal">
+        <div class="wrap">
+            <div class="sec-head">
+                <span class="sec-num">Section 05</span>
+                <h2>Monitoring Log</h2>
+                <p>Our living scientific record, updated three times across the semester: Week 3 (planting), Week 10 and Week 15. Dates are worked out from our planting date.</p>
+            </div>
+
+            <div class="log-wrap"><table class="log">
+                <thead>
+                    <tr>
+                        <th>Entry</th>
+                        <th>Week &amp; date</th>
+                        <th>Malunggay height</th>
+                        <th>Calamansi height</th>
+                        <th>Condition</th>
+                        <th>Notes</th>
+                    </tr>
+                </thead>
+                <tbody id="logBody"></tbody>
+            </table></div>
+            <div class="log-summary" id="logSummary"></div>
+
+            <div class="chart-card">
+                <h4>Growth Chart</h4>
+                <p class="note">Plots both trees' height (cm) at each monitoring week, with the date of each entry shown under the
+                    week number.</p>
+                <canvas id="growthChart" width="900" height="380"></canvas>
+                <div class="legend">
+                    <span><i class="swatch" style="background:#4c7a4e"></i> Malunggay</span>
+                    <span><i class="swatch" style="background:#c79a3e"></i> Calamansi</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= SECTION 6: WHY IT MATTERS ================= -->
+    <section id="matters" class="block reveal">
+        <div class="wrap">
+            <div class="sec-head">
+                <span class="sec-num">Section 06</span>
+                <h2>Why It Matters</h2>
+                <p>Our advocacy voice. A healthy, lively forest is not a favor we do for nature &mdash; it is how nature
+                    looks after us. This is where we stop reporting and start inviting you in.</p>
+            </div>
+
+            <p><strong>The problem.</strong> Forests and trees quietly do work that no machine or budget can fully
+                replace: they hold soil on slopes, slow down heavy rain, cool the air, store carbon, and shelter the
+                birds, insects and soil life that keep a landscape alive. When trees disappear one lot, one hillside and
+                one riverbank at a time, that work disappears with them &mdash; and the cost comes back to us as
+                washed-out soil, flooded lowlands, hotter days and poorer harvests. Oriental Mindoro lies in the
+                Philippine typhoon belt, so every tree that stays standing is one more piece of natural protection for
+                our barangays.</p>
+            <p><strong>Local relevance.</strong> Our two trees stand in ordinary backyards in Victoria and Malabo. One
+                backyard is small, but a province is a patchwork of backyards. If every household keeps a few trees
+                alive, the shade, food, clean air and soil protection add up barangay by barangay.</p>
+
+            <h4 style="margin-top:26px;">A two-way promise: they help us, we help them</h4>
+            <div class="give-grid">
+                <div class="give-card">
+                    <span class="give-icon">&#127788;</span>
+                    <h5>Cleaner air, cooler shade</h5>
+                    <p>Leaves filter dust, release moisture and cast shade that makes a yard, a street or a school
+                        ground noticeably more comfortable.</p>
+                </div>
+                <div class="give-card">
+                    <span class="give-icon">&#128167;</span>
+                    <h5>Protected water and soil</h5>
+                    <p>Roots hold soil together and the canopy softens heavy rain, helping reduce erosion and fast,
+                        muddy runoff.</p>
+                </div>
+                <div class="give-card">
+                    <span class="give-icon">&#127819;</span>
+                    <h5>Food and everyday medicine</h5>
+                    <p>Malunggay leaves in the tinola and monggo, calamansi for vitamin C and a good dipping sauce:
+                        healthy food a few steps from the kitchen.</p>
+                </div>
+                <div class="give-card">
+                    <span class="give-icon">&#128154;</span>
+                    <h5>Calm and togetherness</h5>
+                    <p>Time among green things eases stress and gives families and neighbors a reason to be outdoors
+                        together.</p>
+                </div>
+            </div>
+            <p>That is the heart of our advocacy: a healthy, lively forest and a healthy people are the same project.
+                When we protect trees, they protect our air, water, food and peace of mind. When we neglect them, we
+                feel the loss in our own bodies and homes. For our health, the forest will help us &mdash; but first we
+                have to help it survive, grow and stay alive.</p>
+
+            <h4 style="margin-top:26px;">This project connects to two UN Sustainable Development Goals:</h4>
+            <div class="sdg-row">
+                <span class="sdg-chip">SDG 15 &mdash; Life on Land</span>
+                <span class="sdg-chip">SDG 13 &mdash; Climate Action</span>
+            </div>
+            <p><strong>SDG 15 &mdash; Life on Land.</strong> Every tree we plant adds living habitat, holds soil in
+                place and brings a little more green back to land that was bare. Our two native-friendly backyard trees
+                feed pollinators and birds, and they show neighbors that restoring land can start with one seedling.</p>
+            <p><strong>SDG 13 &mdash; Climate Action.</strong> Trees take in carbon dioxide as they grow and cool the
+                places around them. Malunggay's very fast growth means it starts capturing carbon quickly, while
+                Calamansi is a long-term, low-input household crop that keeps a tree canopy &mdash; and food security
+                &mdash; on the land for years.</p>
+
+            <div class="cta-box">
+                <h4>What we want you to do</h4>
+                <p>Help us build a healthy, lively forest, one backyard at a time:</p>
+                <ul class="cta-list">
+                    <li><strong>Plant one tree this month</strong> &mdash; a Malunggay for fast growth or a Calamansi for
+                        a long-term backyard harvest. Neither needs special soil.</li>
+                    <li><strong>Keep it alive</strong> &mdash; water it, mulch it and protect it through its first dry
+                        season, because a tree that survives is worth ten that were only planted.</li>
+                    <li><strong>Protect the trees already near you</strong> &mdash; speak up when one is cut without a
+                        replacement, and plant two when one is lost.</li>
+                    <li><strong>Pass it on</strong> &mdash; share seedlings, cuttings and fruit with neighbors, and make
+                        a quote card in our Nature Corner below to inspire someone else.</li>
+                </ul>
+            </div>
+
+            <h4 style="margin-top:30px;">Our personal commitment</h4>
+            <p><strong>Lor, Arianna Marie:</strong> I will keep telling the story of ordinary trees, like the
+                malunggay behind the kitchen, in my writing, because people protect what they have learned to notice.
+                Beyond this class I will keep my Malunggay alive through every dry season, share cuttings and seedlings
+                with neighbors and relatives so the tree keeps passing from yard to yard, and keep using its leaves in
+                our meals so it stays part of daily life and not just a project. I also commit to speak up for the
+                trees in my barangay whenever one is at risk of being cut without a replacement, and to plant a new one
+                for every one I see lost. If a healthy, lively forest is what keeps us healthy, then looking after it is
+                simply another way of looking after my family and my community.</p>
+            <p><strong>Nicol, Laidee Kharyl G.:</strong> I will keep caring for my Calamansi long after the semester
+                ends: watering it regularly, giving it full sun, and protecting it from pests without harsh chemicals
+                so it can grow into a tree that feeds my family for many years. I commit to sharing fruit, seedlings and
+                what I have learned about backyard growing with my neighbors, because one healthy tree tends to inspire
+                the next. I will also keep making small choices at home that favor green space over bare ground, and
+                encourage friends and family to plant something they can watch grow. When forests and gardens thrive,
+                they help our health in return through clean air, fresh food and calm, and I want to be someone who
+                helps that cycle keep going.</p>
+        </div>
+    </section>
+
+    <!-- ================= SECTION 7: FREE-CHOICE FEATURE ================= -->
+    <section id="feature" class="block reveal">
+        <div class="wrap">
+            <div class="sec-head">
+                <span class="sec-num">Section 07</span>
+                <h2>Free-Choice Feature: Nature Love Corner</h2>
+                <p>A small space to slow down and feel close to nature. Attach your own photo, pair it with a nature
+                    quote, and download a card you can send to someone you love &mdash; then send a little love to our
+                    trees.</p>
+            </div>
+
+            <div class="love-grid">
+                <div class="qm-preview">
+                    <canvas id="quoteCanvas" width="1080" height="1080"></canvas>
+                </div>
+
+                <div class="qm-controls">
+                    <h4>Make your nature quote card</h4>
+
+                    <div class="qm-row">
+                        <label class="qm-btn" for="quotePhoto">&#128247; Attach a nature photo</label>
+                        <input type="file" accept="image/*" id="quotePhoto" hidden>
+                        <button type="button" class="qm-btn ghost" id="quoteClear">Remove photo</button>
+                    </div>
+
+                    <label for="quoteText">Your nature quote</label>
+                    <textarea id="quoteText" rows="4" maxlength="220"
+                        placeholder="Type a quote about nature, or pick one below"></textarea>
+
+                    <label for="quoteAuthor">Who said it?</label>
+                    <input type="text" id="quoteAuthor" maxlength="60" placeholder="Author (or your own name)">
+
+                    <span class="qm-label">Or pick a quote</span>
+                    <div class="quote-chips" id="quoteChips"></div>
+
+                    <div class="qm-split">
+                        <div>
+                            <label for="quotePos">Text position</label>
+                            <select id="quotePos">
+                                <option value="center">Center</option>
+                                <option value="top">Top</option>
+                                <option value="bottom">Bottom</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="quoteShade">Photo darkening</label>
+                            <input type="range" id="quoteShade" min="0" max="80" value="40">
+                        </div>
+                    </div>
+
+                    <button type="button" class="qm-btn primary" id="quoteDownload">&#11015; Download card (PNG)</button>
+                    <p class="qm-hint">Your photo stays on your device &mdash; it is never uploaded anywhere.</p>
+                </div>
+            </div>
+
+            <div class="love-box">
+                <div id="leafField" class="leaf-field" aria-hidden="true"></div>
+                <h4>Send some love to the trees</h4>
+                <p>Every tree we plant gives back. Tap the button to send a leaf of love and keep our forest growing.
+                </p>
+                <button type="button" class="love-btn" id="loveBtn">&#127807; Send a leaf of love</button>
+                <p class="love-count"><span id="loveCount">0</span> leaves of love sent from this device</p>
+            </div>
+
+            <div class="about-feature">
+                <strong>About this feature:</strong> The Nature Love Corner is built with plain JavaScript and the HTML
+                canvas API. Visitors attach a photo from their own device, add a nature quote, and the page draws the
+                quote over the photo and lets them download it as an image. The photo stays on the visitor's device and
+                is never uploaded. We chose it because it invites visitors to notice the beauty around them and share
+                it with others, which supports our theme of caring for trees together.
+                <br><br>
+                
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap">
+            <span>Tree Lainna &mdash; Monitoring Web Platform</span>
+            <span>&copy; <span id="year"></span></span>
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+
+</body>
+
+</html>
